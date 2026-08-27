@@ -1,0 +1,10 @@
+{
+  "name": "enterprise-evaluation-showcase",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Privacy-safe product showcase for an explainable enterprise digital asset evaluation system.",
+  "type": "module",
+  "scripts": {
+    "validate": "node scripts/validate-showcase.mjs"
+  }
+}
