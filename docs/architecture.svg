@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="660" viewBox="0 0 1200 660" role="img" aria-labelledby="title desc">
+  <title id="title">Enterprise Evaluation system architecture</title>
+  <desc id="desc">Layered enterprise evaluation architecture from authorized sources through raw, derived and assessment fields to score modules, independent risk gates and explainable reports.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#82b956"/></marker>
+    <style>
+      .bg{fill:#0c120e}.panel{fill:#131c16;stroke:#2b3a30;stroke-width:1.5}.accent{fill:#b7f768}.soft{fill:#19271e;stroke:#42604b;stroke-width:1.5}.risk{fill:#251918;stroke:#72534c;stroke-width:1.5}.title{fill:#f4f7f3;font:700 30px 'Segoe UI','Microsoft YaHei',sans-serif}.eyebrow{fill:#b7f768;font:700 12px ui-monospace,monospace;letter-spacing:2px}.label{fill:#f0f4ef;font:700 16px 'Segoe UI','Microsoft YaHei',sans-serif}.sub{fill:#91a095;font:400 12px 'Segoe UI','Microsoft YaHei',sans-serif}.tiny{fill:#718077;font:600 11px ui-monospace,monospace}.number{fill:#b7f768;font:800 26px 'Segoe UI',sans-serif}.line{fill:none;stroke:#82b956;stroke-width:2;marker-end:url(#arrow)}.dash{fill:none;stroke:#87635b;stroke-width:1.7;stroke-dasharray:6 6;marker-end:url(#arrow)}
+    </style>
+  </defs>
+  <rect class="bg" width="1200" height="660" rx="24"/>
+  <text class="eyebrow" x="54" y="48">MANNY · PRODUCT CASE 02 / 03</text>
+  <text class="title" x="54" y="88">Enterprise Evaluation · Explainable rule architecture</text>
+  <text class="sub" x="54" y="116">事实、派生计算与评估判断分层；风险闸门不被综合分数抵消。</text>
+
+  <rect class="soft" x="55" y="170" width="190" height="135" rx="15"/>
+  <text class="tiny" x="80" y="200">AUTHORIZED INPUT</text><text class="label" x="80" y="232">企业数据来源</text>
+  <text class="sub" x="80" y="257">工商 · 财税 · 知识产权</text><text class="sub" x="80" y="278">经营 · 品牌 · 平台资产</text>
+
+  <rect class="panel" x="295" y="170" width="190" height="135" rx="15"/>
+  <text class="tiny" x="320" y="200">NORMALIZATION</text><text class="label" x="320" y="232">字段标准化</text>
+  <text class="sub" x="320" y="257">口径映射 · 类型校验</text><text class="sub" x="320" y="278">缺失与来源标记</text>
+
+  <rect class="panel" x="535" y="155" width="190" height="165" rx="16"/>
+  <text class="tiny" x="560" y="187">RAW LAYER</text><text class="number" x="560" y="225">75</text><text class="label" x="610" y="224">原始字段</text>
+  <text class="sub" x="560" y="254">公开或授权事实</text><text class="sub" x="560" y="275">保留来源与更新时间</text>
+  <rect class="accent" x="560" y="296" width="108" height="5" rx="2.5"/>
+
+  <rect class="panel" x="775" y="155" width="190" height="165" rx="16"/>
+  <text class="tiny" x="800" y="187">DERIVED LAYER</text><text class="number" x="800" y="225">78</text><text class="label" x="850" y="224">派生字段</text>
+  <text class="sub" x="800" y="254">公式 · 聚合 · 状态判断</text><text class="sub" x="800" y="275">计算过程可追溯</text>
+  <rect class="accent" x="800" y="296" width="108" height="5" rx="2.5"/>
+
+  <rect class="soft" x="1015" y="155" width="130" height="165" rx="16"/>
+  <text class="tiny" x="1038" y="187">TOTAL</text><text class="number" x="1038" y="229">176</text><text class="label" x="1038" y="258">字段契约</text><text class="sub" x="1038" y="282">v0.2</text>
+  <path class="line" d="M245 237 H287"/><path class="line" d="M485 237 H527"/><path class="line" d="M725 237 H767"/><path class="line" d="M965 237 H1007"/>
+
+  <rect class="panel" x="295" y="400" width="250" height="118" rx="14"/>
+  <text class="tiny" x="322" y="430">ASSESSMENT LAYER</text><text class="number" x="322" y="469">23</text><text class="label" x="373" y="468">评估规则</text><text class="sub" x="322" y="496">阈值 · 区间 · 证据引用</text>
+  <rect class="soft" x="595" y="400" width="250" height="118" rx="14"/>
+  <text class="tiny" x="622" y="430">WEIGHTED SCORE</text><text class="number" x="622" y="469">5</text><text class="label" x="657" y="468">评分模块</text><text class="sub" x="622" y="496">25 / 30 / 20 / 15 / 10</text>
+  <rect class="risk" x="895" y="400" width="250" height="118" rx="14"/>
+  <text class="tiny" x="922" y="430">INDEPENDENT GATES</text><text x="922" y="469" fill="#e8aa9d" font-family="Segoe UI" font-size="26" font-weight="800">8</text><text class="label" x="957" y="468">风险闸门</text><text class="sub" x="922" y="496">重大风险不被总分抵消</text>
+  <path class="line" d="M870 320 C800 365 505 350 430 392"/><path class="line" d="M900 320 C860 360 755 350 725 392"/><path class="dash" d="M930 320 C970 355 1010 365 1020 392"/>
+
+  <rect class="soft" x="385" y="565" width="430" height="62" rx="12"/>
+  <text class="label" x="410" y="593">Explainable Result Report</text><text class="sub" x="410" y="614">综合评分 · 风险项 · 缺失项 · 证据 · 改进建议</text>
+  <path class="line" d="M545 518 C550 540 565 548 585 557"/><path class="line" d="M720 518 V557"/><path class="dash" d="M1020 518 C960 550 850 550 790 570"/>
+  <text class="tiny" x="55" y="625">PRINCIPLE · FACTS ≠ DERIVATIONS ≠ JUDGMENTS · UNKNOWN ≠ ZERO</text>
+</svg>
